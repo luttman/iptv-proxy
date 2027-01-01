@@ -14,7 +14,7 @@ jobs:
       with:
         go-version-file: go.mod
     - name: Run golangci-lint
-      uses: golangci/golangci-lint-action@v9
+      uses: golangci/golangci-lint-action@v10
       with:
         version: v2.12.2
     - name: Run tests and attempt building
